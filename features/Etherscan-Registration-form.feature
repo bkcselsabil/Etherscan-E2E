@@ -15,7 +15,7 @@ Scenario Outline: As someone who wants to sign up
 
        | username                                                                                 | email                     |password       | confpassword  | result  |
        | selsabil                                                                                 | selsabil.projob@gmail.com | Password1234! | Password1234! | valid   | 
-       | selsabil6                                                                                | selsabil7@gmail.com       | Password7777? |               | invalid |
+       | selsabil0                                                                                | selsabil7@gmail.com       | Password7777? |               | invalid |
        | selsabil5                                                                                | selsabil6@gmail.com       |               | Password6666? | invalid |
        | selsabil4                                                                                |                           | Password5555? | Password5555? | invalid |
        |                                                                                          | selsabil5@gmail.com       | Password4444? | Password4444? | invalid |
