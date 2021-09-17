@@ -1,0 +1,26 @@
+{
+  "name": "Etherscan-E2E",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bkcselsabil/Etherscan-E2E.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/bkcselsabil/Etherscan-E2E/issues"
+  },
+  "homepage": "https://github.com/bkcselsabil/Etherscan-E2E#readme",
+  "devDependencies": {
+    "@cucumber/cucumber": "^7.3.1",
+    "chai": "^4.3.4",
+    "chromedriver": "^93.0.1",
+    "selenium-webdriver": "^4.0.0-rc-1"
+  }
+}
