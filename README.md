@@ -1,5 +1,6 @@
 # Etherscan-E2E
 
+# a) Please check Etherscan-Registration-form.feature for scenarios definition
 
 # E2E Test report preview
 
@@ -16,7 +17,7 @@
 
 
 
-## Tools
+## b) Tools
 
 ### Cucumber 
 
@@ -27,7 +28,12 @@ Cucumber as behavior-driven development (BDD) tool framework allows test cases t
 Selenium automates browsers. It is a highly popular testing framework and set of tools for testing web-based applications which is preferred by technical teams to be used for automated UI testing.
 
 
-## Usage
+### Jenkins Job/ Webhook (Enable Automatic testing)
+
+We could take this further by enabling webhooks and integrate them to a Jenkins job, so that whenever a Developer pushes a new code we can run our E2E test before deploying to master.
+
+
+## c) Running the actual tests
 
 Installing yarn or just use the default npm
 
