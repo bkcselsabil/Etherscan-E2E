@@ -1,6 +1,21 @@
 # Etherscan-E2E
 
 
+# E2E Test report preview
+
+## Running locally
+
+<img width="808" alt="Screenshot 2021-09-19 at 20 24 15" src="https://user-images.githubusercontent.com/90571740/133939828-c2ff4cd0-b2e3-4e18-91fd-69d84eaea329.png">
+
+## Publishing the report to Cucumber
+
+<img width="1404" alt="Screenshot 2021-09-19 at 21 07 09" src="https://user-images.githubusercontent.com/90571740/133939832-09c433af-b722-44ba-8bfd-8e3afea20b3f.png">
+
+
+<img width="999" alt="Screenshot 2021-09-19 at 21 08 11" src="https://user-images.githubusercontent.com/90571740/133939850-38bb2711-216b-4f4a-b2e9-410f103e4a17.png">
+
+
+
 ## Tools
 
 ### Cucumber 
