@@ -29,13 +29,10 @@ Selenium automates browsers. It is a highly popular testing framework and set 
 
 ## Usage
 
-Installing yarn
+Installing yarn or just use the default npm
 
-```shell
-yarn install
-```
 
-Installing packages 
+Installing DEV packages 
 
 ```shell
 yarn 
