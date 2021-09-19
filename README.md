@@ -32,6 +32,7 @@ Selenium automates browsers. It is a highly popular testing framework and set 
 
 We could take this further by enabling webhooks and integrate them to a Jenkins job, so that whenever a Developer pushes a new code we can run our E2E test before deploying to master.
 
+When the test passes then deployment is allowed, when the test fail then deployment is blocked.
 
 ## c) Running the actual tests
 
