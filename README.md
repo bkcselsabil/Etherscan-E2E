@@ -1,6 +1,6 @@
 # Etherscan-E2E
 
-# a) Please check Etherscan-Registration-form.feature for scenarios definition
+# a) Please check "Etherscan-Registration-form.feature" file for scenarios definition
 
 # E2E Test report preview
 
